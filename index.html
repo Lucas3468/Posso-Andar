@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Posso Andar? - semáforo inteligente para pessoas com deficiência visual.">
-  <title>Posso Andar?</title>
+  <meta name="description" content="Posso Andar? — semáforo inteligente para pessoas com deficiência visual.">
+  <title>Posso Andar? — Home</title>
 
   <style>
     :root {
@@ -12,135 +12,30 @@
       --green-dark: #064d33;
       --yellow: #f5bb16;
       --red: #b52b22;
-      --blue: #24638a;
       --ink: #263238;
       --muted: #59666b;
       --paper: #f6f7f4;
-      --navy: #242933;
-      --navy-dark: #1d232d;
       --white: #ffffff;
       --line: #dce2de;
       --radius: 16px;
-      --shadow: 0 12px 32px rgba(26, 45, 37, 0.09);
     }
 
     * {
       box-sizing: border-box;
     }
 
-    html {
-      scroll-behavior: smooth;
-      scroll-padding-top: 80px;
-    }
-
     body {
       margin: 0;
-      color: var(--ink);
       background: var(--paper);
+      color: var(--ink);
       font-family: Arial, Helvetica, sans-serif;
       line-height: 1.6;
     }
 
-    a {
-      color: inherit;
-    }
-
-    .wrap {
+    main {
       width: min(1120px, calc(100% - 32px));
       margin-inline: auto;
-    }
-
-    .site-header {
-      position: sticky;
-      top: 0;
-      z-index: 20;
-      background: rgba(255, 255, 255, 0.96);
-      border-bottom: 1px solid var(--line);
-      backdrop-filter: blur(10px);
-    }
-
-    .header-inner {
-      min-height: 72px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-    }
-
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      color: var(--green-dark);
-      font-size: 20px;
-      font-weight: 800;
-      text-decoration: none;
-    }
-
-    .brand-mark {
-      width: 38px;
-      height: 38px;
-      display: grid;
-      place-items: center;
-      color: var(--white);
-      background: var(--green);
-      border-radius: 12px;
-    }
-
-    .site-nav {
-      display: flex;
-      gap: 6px;
-    }
-
-    .site-nav a {
-      padding: 8px 12px;
-      color: var(--ink);
-      border-radius: 999px;
-      font-weight: 700;
-      text-decoration: none;
-    }
-
-    .site-nav a:hover {
-      color: var(--green-dark);
-      background: #eaf3ed;
-    }
-
-    .menu-toggle {
-      display: none;
-      padding: 8px 12px;
-      background: var(--white);
-      border: 1px solid var(--line);
-      border-radius: 8px;
-      font: inherit;
-      font-weight: 700;
-    }
-
-    .banner {
-      min-height: 260px;
-      display: grid;
-      place-items: center;
-      background-position: center;
-      background-size: cover;
-    }
-
-    .banner-home {
-      background: var(--green);
-      background-image: url("assets/banner-home.jpg");
-    }
-
-    .banner-sr1 {
-      background: var(--yellow);
-      background-image: url("assets/banner-sr1.jpg");
-    }
-
-    .banner-sr2 {
-      background: var(--red);
-      background-image: url("assets/banner-sr2.jpg");
-    }
-
-    .banner-aprendizados {
-      background: var(--blue);
-      background-image: url("assets/banner-licoes.jpg");
+      padding: 72px 0;
     }
 
     .intro {
@@ -148,7 +43,6 @@
       grid-template-columns: 1.2fr 0.8fr;
       gap: 48px;
       align-items: center;
-      padding: 72px 0;
     }
 
     .eyebrow {
@@ -189,45 +83,12 @@
       font-size: 19px;
     }
 
-    .actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      margin-top: 24px;
-    }
-
-    .button,
-    .link-button {
-      min-height: 48px;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      padding: 12px 18px;
-      border: 2px solid var(--green);
-      border-radius: 999px;
-      background: var(--green);
-      color: var(--white);
-      font-weight: 800;
-      text-decoration: none;
-    }
-
-    .button.secondary {
-      color: var(--green-dark);
-      background: transparent;
-    }
-
-    .button:hover,
-    .link-button:hover {
-      background: var(--green-dark);
-      border-color: var(--green-dark);
-    }
-
     .signal-card {
       padding: 24px;
       background: var(--white);
       border: 1px solid var(--line);
       border-radius: var(--radius);
-      box-shadow: var(--shadow);
+      box-shadow: 0 12px 32px rgba(26, 45, 37, 0.09);
     }
 
     .signal-card p {
@@ -246,16 +107,20 @@
       border-radius: 50%;
     }
 
-    .signal-light.red { background: #d94b40; }
-    .signal-light.yellow { background: #f5bb16; }
-    .signal-light.green { background: #15945e; }
-
-    .section {
-      padding: 72px 0;
+    .signal-light.red {
+      background: #d94b40;
     }
 
-    .section-white {
-      background: var(--white);
+    .signal-light.yellow {
+      background: #f5bb16;
+    }
+
+    .signal-light.green {
+      background: #15945e;
+    }
+
+    .section {
+      padding: 72px 0 24px;
     }
 
     .cards {
@@ -270,7 +135,6 @@
       background: var(--white);
       border: 1px solid var(--line);
       border-radius: var(--radius);
-      box-shadow: 0 6px 20px rgba(26, 45, 37, 0.05);
     }
 
     .card p {
@@ -289,497 +153,86 @@
       font-weight: 800;
     }
 
-    .sr-section {
-      background: var(--navy);
-      color: var(--white);
-    }
-
-    .sr-intro {
-      max-width: 760px;
-      margin: 0 auto 36px;
-      text-align: center;
-    }
-
-    .sr-intro p {
-      color: #d9dfe7;
-    }
-
-    .week-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 16px;
-    }
-
-    .week-card {
-      border: 0;
-    }
-
-    .week-button {
-      width: 100%;
-      min-height: 130px;
-      padding: 20px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      border: 1px solid #454d58;
-      border-radius: 14px;
-      background: #303742;
-      color: var(--white);
-      text-align: left;
-      cursor: pointer;
-      font: inherit;
-    }
-
-    .week-button:hover,
-    .week-button.active {
-      border-color: var(--yellow);
-      background: #39424f;
-    }
-
-    .week-button strong {
-      font-size: 20px;
-    }
-
-    .week-button span {
-      color: #ccd3dc;
-      font-size: 14px;
-    }
-
-    .week-panel {
-      display: none;
-      margin-top: 24px;
-      padding: 32px;
-      background: var(--navy-dark);
-      border: 1px solid #454d58;
-      border-radius: var(--radius);
-    }
-
-    .week-panel.active {
-      display: block;
-    }
-
-    .week-content {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 32px;
-      align-items: start;
-    }
-
-    .week-content p {
-      color: #d9dfe7;
-    }
-
-    .content-box,
-    .image-placeholder {
-      padding: 24px;
-      background: #303742;
-      border: 1px solid #4a5360;
-      border-radius: 14px;
-    }
-
-    .image-placeholder {
-      min-height: 260px;
-      display: grid;
-      place-items: center;
-      border-style: dashed;
-      color: #d9dfe7;
-      text-align: center;
-    }
-
-    .image-placeholder img {
-      width: 100%;
-      border-radius: 10px;
-    }
-
-    .links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      margin-top: 20px;
-    }
-
-    .link-button {
-      min-height: 44px;
-      background: var(--white);
-      border-color: var(--white);
-      color: var(--ink);
-    }
-
-    .link-button:hover {
-      color: var(--white);
-    }
-
-    .footer {
-      padding: 32px 0;
-      background: var(--green-dark);
-      color: #eaf3ed;
-    }
-
-    .footer-inner {
-      display: flex;
-      justify-content: space-between;
-      gap: 20px;
-    }
-
-    .footer p {
-      margin: 4px 0 0;
-    }
-
     @media (max-width: 760px) {
-      .header-inner {
-        min-height: 64px;
-      }
-
-      .menu-toggle {
-        display: block;
-      }
-
-      .site-nav {
-        position: absolute;
-        top: 64px;
-        left: 0;
-        right: 0;
-        display: none;
-        flex-direction: column;
-        padding: 12px 16px 16px;
-        background: var(--white);
-        border-bottom: 1px solid var(--line);
-      }
-
-      .site-nav.open {
-        display: flex;
+      main {
+        padding: 40px 0;
       }
 
       .intro,
-      .week-content {
+      .cards {
         grid-template-columns: 1fr;
       }
 
-      .cards,
-      .week-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .banner {
-        min-height: 180px;
-      }
-
-      .footer-inner {
-        flex-direction: column;
+      h1 {
+        font-size: 42px;
       }
     }
   </style>
 </head>
 
 <body>
-  <header class="site-header">
-    <div class="wrap header-inner">
-      <a class="brand" href="#inicio">
-        <span class="brand-mark" aria-hidden="true">●</span>
-        <span>Posso Andar?</span>
-      </a>
-
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu">
-        Menu
-      </button>
-
-      <nav class="site-nav" id="menu" aria-label="Navegação principal">
-        <a href="#inicio">Home</a>
-        <a href="#sr1">SR1</a>
-        <a href="#sr2">SR2</a>
-        <a href="#aprendizados">Lições aprendidas</a>
-        <a href="#sobre">Sobre</a>
-      </nav>
-    </div>
-  </header>
-
   <main>
-    <section id="inicio">
-      <div class="banner banner-home" role="img"
-           aria-label="Banner do projeto Posso Andar?"></div>
+    <section class="intro">
+      <div>
+        <p class="eyebrow">Mobilidade • Acessibilidade • Recife</p>
+        <h1>Atravessar a rua também é um direito.</h1>
 
-      <div class="wrap intro">
-        <div>
-          <p class="eyebrow">Mobilidade • Acessibilidade • Recife</p>
-          <h1>Atravessar a rua também é um direito.</h1>
-          <p class="lead">
-            O Posso Andar? é um semáforo inteligente desenvolvido para apoiar
-            pessoas cegas e com baixa visão.
-          </p>
-          <p>
-            O projeto usa sinais sonoros para indicar o estado do semáforo
-            e ajusta o volume dos bips conforme o ruído da avenida.
-          </p>
+        <p class="lead">
+          O Posso Andar? é um semáforo inteligente desenvolvido para apoiar
+          pessoas cegas e com baixa visão.
+        </p>
 
-          <div class="actions">
-            <a class="button" href="#como-funciona">Conheça a proposta</a>
-            <a class="button secondary" href="#sr1">Acompanhe o projeto</a>
-          </div>
+        <p>
+          O projeto usa sinais sonoros para indicar o estado do semáforo
+          e ajusta o volume dos bips conforme o ruído da avenida.
+        </p>
+      </div>
+
+      <aside class="signal-card">
+        <div class="signal" aria-hidden="true">
+          <span class="signal-light red"></span>
+          <span class="signal-light yellow"></span>
+          <span class="signal-light green"></span>
         </div>
 
-        <aside class="signal-card">
-          <div class="signal" aria-hidden="true">
-            <span class="signal-light red"></span>
-            <span class="signal-light yellow"></span>
-            <span class="signal-light green"></span>
-          </div>
-
-          <h2>Um sinal mais audível</h2>
-          <p>
-            Os avisos sonoros devem ser percebidos no ambiente urbano,
-            mesmo em avenidas com diferentes níveis de ruído.
-          </p>
-        </aside>
-      </div>
+        <h2>Um sinal mais audível</h2>
+        <p>
+          Os avisos sonoros devem ser percebidos no ambiente urbano,
+          mesmo em avenidas com diferentes níveis de ruído.
+        </p>
+      </aside>
     </section>
 
-    <section class="section section-white" id="como-funciona">
-      <div class="wrap">
-        <p class="eyebrow">A proposta</p>
-        <h2>Como a ideia funciona</h2>
+    <section class="section">
+      <p class="eyebrow">A proposta</p>
+      <h2>Como a ideia funciona</h2>
 
-        <div class="cards">
-          <article class="card">
-            <span class="number">01</span>
-            <h3>Detecta o ambiente</h3>
-            <p>O sistema identifica o nível de ruído ao redor da travessia.</p>
-          </article>
+      <div class="cards">
+        <article class="card">
+          <span class="number">01</span>
+          <h3>Detecta o ambiente</h3>
+          <p>
+            O sistema identifica o nível de ruído ao redor da travessia.
+          </p>
+        </article>
 
-          <article class="card">
-            <span class="number">02</span>
-            <h3>Emite sinais sonoros</h3>
-            <p>Os bips informam o estado atual do semáforo de forma acessível.</p>
-          </article>
+        <article class="card">
+          <span class="number">02</span>
+          <h3>Emite sinais sonoros</h3>
+          <p>
+            Os bips informam o estado atual do semáforo de forma acessível.
+          </p>
+        </article>
 
-          <article class="card">
-            <span class="number">03</span>
-            <h3>Ajusta o volume</h3>
-            <p>A intensidade do som se adapta ao ruído da avenida.</p>
-          </article>
-        </div>
+        <article class="card">
+          <span class="number">03</span>
+          <h3>Ajusta o volume</h3>
+          <p>
+            A intensidade do som se adapta ao ruído da avenida.
+          </p>
+        </article>
       </div>
     </section>
-
-    <section class="sr-section" id="sr1">
-      <div class="banner banner-sr1" role="img"
-           aria-label="Banner da seção SR1"></div>
-
-      <div class="wrap section">
-        <div class="sr-intro">
-          <p class="eyebrow">Etapas do projeto</p>
-          <h2>SR1 — desenvolvimento</h2>
-          <p>Selecione uma semana para visualizar o trabalho realizado.</p>
-        </div>
-
-        <div class="week-grid">
-          <button class="week-button" type="button" data-week="semana-1">
-            <strong>Semana 1</strong>
-            <span>Organização da equipe</span>
-          </button>
-
-          <button class="week-button" type="button" data-week="semana-2">
-            <strong>Semana 2</strong>
-            <span>Desk Research</span>
-          </button>
-
-          <button class="week-button" type="button" data-week="semana-3">
-            <strong>Semana 3</strong>
-            <span>Problema Cabeludo</span>
-          </button>
-
-          <button class="week-button" type="button" data-week="semana-4">
-            <strong>Semana 4</strong>
-            <span>Método 635 e Kickoff</span>
-          </button>
-
-          <button class="week-button" type="button" data-week="semana-5">
-            <strong>Semana 5</strong>
-            <span>Don't Build This</span>
-          </button>
-
-          <button class="week-button" type="button" data-week="semana-6">
-            <strong>Semana 6</strong>
-            <span>Benchmark e refinamento</span>
-          </button>
-
-          <button class="week-button" type="button" data-week="semana-7">
-            <strong>Semana 7</strong>
-            <span>Apresentação do SR1</span>
-          </button>
-        </div>
-
-        <div class="week-panel" id="semana-1">
-          <h2>Semana 1 — organização da equipe</h2>
-          <div class="week-content">
-            <div class="content-box">
-              <p>
-                Na primeira semana, depois da organização das equipes,
-                criamos o site no Google Sites e uma página para apresentar
-                os integrantes.
-              </p>
-              <p>
-                Essa página reuniu nomes, e-mails, Slack e cursos de cada
-                participante na CESAR School.
-              </p>
-            </div>
-
-            <div class="image-placeholder">
-              Espaço para as imagens da apresentação da equipe
-            </div>
-          </div>
-        </div>
-
-        <div class="week-panel" id="semana-2">
-          <h2>Semana 2 — Desk Research</h2>
-          <div class="week-content">
-            <div class="content-box">
-              <p>
-                Com as pesquisas realizadas, organizamos notícias, dados,
-                produção acadêmica, vídeos e podcasts relacionados ao
-                tema.
-              </p>
-              <p>
-                A investigação permitiu compreender melhor a acessibilidade
-                existente no Recife e como as barreiras urbanas afetam
-                pessoas com deficiência visual.
-              </p>
-              <p>
-                Também criamos uma Máquina do Tempo para organizar como o
-                problema se modifica ao longo do tempo e alinhar expectativas
-                para possíveis soluções futuras.
-              </p>
-            </div>
-
-            <div class="image-placeholder">
-              Espaço para o quadro de Desk Research e a Máquina do Tempo
-            </div>
-          </div>
-        </div>
-
-        <div class="week-panel" id="semana-3">
-          <h2>Semana 3 — Problema Cabeludo</h2>
-          <div class="week-content">
-            <div class="content-box">
-              <p>
-                Nesta etapa, estruturamos o Problema Cabeludo a partir do
-                tema e da mobilidade dos deficientes visuais no Recife.
-              </p>
-              <p>
-                O quadro relacionou o problema principal, as dificuldades,
-                os desafios para solução, o público-alvo e possíveis
-                oportunidades de melhoria.
-              </p>
-              <p>
-                O objetivo foi transformar uma questão ampla em uma definição
-                mais clara para orientar as próximas etapas do projeto.
-              </p>
-            </div>
-
-            <div class="image-placeholder">
-              Espaço para o quadro “Problema Cabeludo”
-            </div>
-          </div>
-        </div>
-
-        <div class="week-panel" id="semana-4">
-          <h2>Semana 4 — Método 635 e Kickoff</h2>
-          <div class="week-content">
-            <div class="content-box">
-              <p>
-                Utilizamos o Método 635 com dez participantes para gerar e
-                combinar possíveis soluções.
-              </p>
-              <p>
-                Depois, criamos uma Matriz de Priorização dividindo as ideias
-                entre Quick Wins, Grandes Projetos, Fill-ins e itens que
-                poderiam ser descartados.
-              </p>
-              <p>
-                A matriz considerou impacto, esforço e viabilidade.
-              </p>
-
-              <div class="links">
-                <a class="link-button"
-                   href="https://www.canva.com/design/DAHT-9Gx8zc/6JSYiNPc3olZfX94K85NXA/edit"
-                   target="_blank"
-                   rel="noopener noreferrer">
-                  Abrir Kickoff
-                </a>
-              </div>
-            </div>
-
-            <div class="image-placeholder">
-              Espaço para o Método 635 e a Matriz de Priorização
-            </div>
-          </div>
-        </div>
-
-        <div class="week-panel" id="semana-5">
-          <h2>Semana 5 — Don't Build This</h2>
-          <div class="week-content">
-            <div class="content-box">
-              <p>
-                Nesta semana, utilizamos o “Don’t Build This” para validar
-                a ideia e identificar inconsistências e lacunas.
-              </p>
-              <p>
-                Na avaliação inicial, o projeto recebeu nota 34/100.
-                Depois dos comentários críticos, refinamos o texto, o escopo
-                e a proposta. Na última avaliação, a ideia alcançou 91/100.
-              </p>
-              <p>
-                O processo seguiu três etapas:
-                problema → hipótese → protótipo → experimento → métricas → resultado.
-              </p>
-
-              <div class="links">
-                <a class="link-button"
-                   href="https://docs.google.com/document/d/14sxEiVfWzB5OLyz5Z9_fTR1AWJoo9Y7C_neTM3v-0UI/edit?tab=t.0"
-                   target="_blank"
-                   rel="noopener noreferrer">
-                  Abrir prompt da avaliação
-                </a>
-              </div>
-            </div>
-
-            <div class="image-placeholder">
-              Espaço para o relatório e o resultado das avaliações
-            </div>
-          </div>
-        </div>
-
-        <div class="week-panel" id="semana-6">
-          <h2>Semana 6 — Benchmark e refinamento</h2>
-          <div class="week-content">
-            <div class="content-box">
-              <p>
-                Realizamos um benchmark para conhecer soluções e projetos
-                já desenvolvidos para problemas semelhantes.
-              </p>
-              <p>
-                A partir das referências, identificamos boas práticas e
-                possibilidades de melhorar o projeto.
-              </p>
-              <p>
-                Em seguida, refinamos a ideia do produto, os diferenciais
-                e os critérios técnicos da solução.
-              </p>
-
-              <div class="links">
-                <a class="link-button"
-                   href="https://www.figma.com/board/AZ6qdLvT72FHdxVquxqeXX/Refinamento?node-id=0-1&p=f"
-                   target="_blank"
-                   rel="noopener noreferrer">
-                  Abrir Refinamento
-                </a>
-
-                <a class="link-button"
-                   href="https://www.figma.com/board/AZ6qdLvT72FHdxVquxqeXX/Refinamento?node-id=0-1&p=f"
-                   target="_blank"
-                   rel="noopener noreferrer">
-                  Abrir Benchmark
-                </a>
-              </div>
-            </div>
-
-            <div class="image-placehold
+  </main>
+</body>
+</html>
