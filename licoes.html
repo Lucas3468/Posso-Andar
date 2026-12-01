@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Reflexões e lições aprendidas durante o desenvolvimento do projeto Posso Andar?.">
   <title>Posso Andar? — Lições aprendidas</title>
 
   <style>
@@ -35,6 +36,7 @@
     }
 
     .eyebrow {
+      margin: 0 0 8px;
       color: var(--blue);
       font-size: 13px;
       font-weight: 800;
@@ -49,40 +51,112 @@
     }
 
     h1 {
-      margin: 8px 0 32px;
+      margin: 8px 0 24px;
       color: var(--blue-dark);
       font-size: clamp(42px, 6vw, 68px);
     }
 
-    .cards {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 16px;
+    h2 {
+      margin: 0 0 16px;
+      color: var(--blue-dark);
+      font-size: clamp(24px, 3vw, 32px);
     }
 
-    .card {
-      min-height: 220px;
+    h3 {
+      margin: 0 0 8px;
+      color: var(--blue-dark);
+    }
+
+    p {
+      margin: 0 0 16px;
+    }
+
+    .intro,
+    .content-card,
+    .image-card {
       padding: 24px;
       background: var(--white);
       border: 1px solid var(--line);
       border-radius: 16px;
     }
 
-    .card p {
-      color: var(--muted);
+    .intro {
+      margin-bottom: 32px;
     }
 
-    .number {
-      width: 42px;
-      height: 42px;
+    .section {
+      margin-top: 40px;
+    }
+
+    .section-heading {
+      margin-bottom: 20px;
+    }
+
+    .content-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .content-card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .plan {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      align-items: start;
+    }
+
+    .problem {
+      margin: 0 0 20px;
+      padding: 16px;
+      background: #ddeaf1;
+      border-radius: 12px;
+    }
+
+    .problem strong {
+      color: var(--blue-dark);
+    }
+
+    .actions {
+      margin: 0;
+      padding-left: 22px;
+    }
+
+    .actions li {
+      margin-bottom: 12px;
+    }
+
+    .image-placeholder {
+      min-height: 280px;
       display: grid;
       place-items: center;
-      margin-bottom: 16px;
+      padding: 24px;
+      border: 2px dashed #9bb9ca;
       border-radius: 12px;
-      background: #ddeaf1;
+      background: #f7fbfd;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    .image-placeholder strong {
+      display: block;
+      margin-bottom: 8px;
       color: var(--blue-dark);
-      font-size: 20px;
-      font-weight: 800;
+      font-size: 18px;
+    }
+
+    .image-placeholder span {
+      display: block;
+      font-size: 14px;
+    }
+
+    .image-note {
+      margin: 12px 0 0;
+      color: var(--muted);
+      font-size: 14px;
     }
 
     @media (max-width: 760px) {
@@ -90,12 +164,19 @@
         padding: 40px 0;
       }
 
-      h1 {
-        font-size: 42px;
+      .content-grid,
+      .plan {
+        grid-template-columns: 1fr;
       }
 
-      .cards {
-        grid-template-columns: 1fr;
+      .intro,
+      .content-card,
+      .image-card {
+        padding: 20px;
+      }
+
+      .image-placeholder {
+        min-height: 220px;
       }
     }
   </style>
@@ -103,33 +184,135 @@
 
 <body>
   <main>
-    <p class="eyebrow">Reflexão da equipe</p>
-    <h1>Lições aprendidas</h1>
+    <header>
+      <p class="eyebrow">Reflexão da equipe</p>
+      <h1>Lições aprendidas</h1>
+    </header>
 
-    <section class="cards">
-      <article class="card">
-        <span class="number">✓</span>
-        <h2>O que deu certo</h2>
-        <p>
-          Organização da equipe, pesquisa, documentação e refinamento da ideia.
-        </p>
-      </article>
+    <section class="intro">
+      <h2>Avaliação do grupo</h2>
+      <p>
+        Realizamos uma avaliação do nosso grupo. Essa foi a segunda vez que
+        fizemos uma atividade parecida. Registramos o que consideramos positivo,
+        o que não deu certo e o que podemos melhorar.
+      </p>
+    </section>
 
-      <article class="card">
-        <span class="number">↗</span>
-        <h2>O que melhorar</h2>
-        <p>
-          Validação, testes com usuários e detalhamento técnico da solução.
-        </p>
-      </article>
+    <section class="section" aria-labelledby="sessao-title">
+      <div class="section-heading">
+        <p class="eyebrow">Retrospectiva</p>
+        <h2 id="sessao-title">O que aprendemos com o processo</h2>
+      </div>
 
-      <article class="card">
-        <span class="number">→</span>
-        <h2>Plano de ação</h2>
+      <div class="content-grid">
+        <article class="content-card">
+          <p>
+            A sessão de lições aprendidas é uma parte muito importante do
+            projeto. Nela, debatemos e reconhecemos o que aprendemos até o
+            momento, colocando em palavras o que estávamos pensando e sentindo
+            sobre o nosso processo.
+          </p>
+          <p>
+            A partir dessa conversa, pudemos dar feedback ao grupo e destacar
+            tanto os pontos que poderíamos melhorar quanto aqueles com os quais
+            estávamos satisfeitos e que poderíamos manter.
+          </p>
+        </article>
+
+        <article class="content-card">
+          <p>
+            Essa atividade foi importante porque reconhecer e debater sobre o
+            nosso processo também faz parte do desenvolvimento do projeto.
+            Refletir sobre o que já fizemos nos ajudou a identificar nossos
+            pontos fortes e perceber o que ainda podemos aprimorar.
+          </p>
+          <p>
+            Além disso, tivemos uma visão mais ampla do projeto como um todo.
+          </p>
+        </article>
+      </div>
+
+      <figure class="image-card" style="margin: 16px 0 0;">
+        <div class="image-placeholder">
+          <div>
+            <strong>Espaço para a captura do quadro de retrospectiva</strong>
+            <span>O que deu certo • O que não deu certo • O que podemos melhorar</span>
+          </div>
+        </div>
+        <figcaption class="image-note">
+          A captura de tela do site antigo pode ser colocada neste espaço.
+        </figcaption>
+      </figure>
+    </section>
+
+    <section class="section" aria-labelledby="plano-title">
+      <div class="section-heading">
+        <p class="eyebrow">Próximos passos</p>
+        <h2 id="plano-title">Plano de ação</h2>
+      </div>
+
+      <div class="plan">
+        <article class="content-card">
+          <p>
+            Também elaboramos um plano de ação. Além dos pontos levantados na
+            sessão de lições aprendidas, identificamos um problema que precisava
+            da atenção de todo o grupo: melhorar as apresentações.
+          </p>
+
+          <p>
+            Escolhemos focar nas apresentações futuras por entendermos que elas
+            são essenciais para alcançarmos melhores resultados nas próximas
+            etapas do projeto. Depois de identificar o problema, pensamos juntos
+            em ações para melhorar nossas apresentações e nosso desempenho como
+            grupo.
+          </p>
+
+          <div class="problem">
+            <strong>Problema identificado:</strong> melhoria nas apresentações.
+          </div>
+
+          <h3>Ações propostas</h3>
+          <ul class="actions">
+            <li>
+              Ensaiar as apresentações, controlando o tempo e simulando uma
+              plateia.
+            </li>
+            <li>
+              Contextualizar o tema para o público, por exemplo, com uma
+              história, um relato ou uma encenação.
+            </li>
+            <li>
+              Incentivar a participação de cada membro, com contribuição de
+              ideias e preparação com antecedência.
+            </li>
+          </ul>
+        </article>
+
+        <figure class="image-card" style="margin: 0;">
+          <div class="image-placeholder">
+            <div>
+              <strong>Espaço para a captura do plano de ação</strong>
+              <span>Problema identificado e ações planejadas pela equipe</span>
+            </div>
+          </div>
+          <figcaption class="image-note">
+            Substitua este espaço pela captura de tela do plano de ação.
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="semana-title">
+      <div class="content-card">
+        <p class="eyebrow">Registro do projeto</p>
+        <h2 id="semana-title">Semana 10</h2>
         <p>
-          Concluir o protótipo, registrar testes e preparar os próximos resultados.
+          A avaliação do grupo reuniu os pontos positivos, os desafios e as
+          oportunidades de melhoria identificados pela equipe. As reflexões
+          registradas servem como referência para orientar os próximos passos
+          do projeto.
         </p>
-      </article>
+      </div>
     </section>
   </main>
 </body>
