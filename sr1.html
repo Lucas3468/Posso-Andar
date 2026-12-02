@@ -103,14 +103,16 @@
       align-items: start;
     }
 
-    .content-box, .image-placeholder {
+    .content-box, .image-placeholder,
+    .project-image, .image-fallback {
       padding: 24px;
       background: var(--panel);
       border: 1px solid #4a5360;
       border-radius: 14px;
     }
 
-    .image-placeholder {
+    .image-placeholder,
+    .image-fallback {
       min-height: 260px;
       display: grid;
       place-items: center;
@@ -119,7 +121,7 @@
       text-align: center;
     }
 
-    .week-panel img {
+    .project-image {
       display: block;
       width: 100%;
       height: 100%;
@@ -127,9 +129,6 @@
       max-height: 520px;
       padding: 8px;
       object-fit: contain;
-      background: var(--panel);
-      border: 1px solid #4a5360;
-      border-radius: 14px;
     }
 
     .week-2-images, .week-4-images, .week-5-images, .week-6-images {
@@ -152,15 +151,11 @@
       padding: 16px;
     }
 
-    .week-2-images img {
-      display: block;
-      width: 100%;
+    .week-2-images .project-image {
       height: 260px;
+      min-height: 260px;
+      max-height: 260px;
       padding: 8px;
-      object-fit: contain;
-      background: var(--panel);
-      border: 1px solid #4a5360;
-      border-radius: 14px;
     }
 
     .week-2-images figcaption,
@@ -221,34 +216,13 @@
     </section>
 
     <section class="week-grid" aria-label="Semanas do SR1">
-      <button class="week-button" type="button" data-week="semana-1">
-        <strong>Semana 1</strong>
-        <span>Organização da equipe</span>
-      </button>
-      <button class="week-button" type="button" data-week="semana-2">
-        <strong>Semana 2</strong>
-        <span>Desk Research e Máquina do Tempo</span>
-      </button>
-      <button class="week-button" type="button" data-week="semana-3">
-        <strong>Semana 3</strong>
-        <span>Problema Cabeludo</span>
-      </button>
-      <button class="week-button" type="button" data-week="semana-4">
-        <strong>Semana 4</strong>
-        <span>Método 635 e Kickoff</span>
-      </button>
-      <button class="week-button" type="button" data-week="semana-5">
-        <strong>Semana 5</strong>
-        <span>Don't Build This</span>
-      </button>
-      <button class="week-button" type="button" data-week="semana-6">
-        <strong>Semana 6</strong>
-        <span>Benchmark e refinamento</span>
-      </button>
-      <button class="week-button" type="button" data-week="semana-7">
-        <strong>Semana 7</strong>
-        <span>Apresentação do SR1</span>
-      </button>
+      <button class="week-button" type="button" data-week="semana-1"><strong>Semana 1</strong><span>Organização da equipe</span></button>
+      <button class="week-button" type="button" data-week="semana-2"><strong>Semana 2</strong><span>Desk Research e Máquina do Tempo</span></button>
+      <button class="week-button" type="button" data-week="semana-3"><strong>Semana 3</strong><span>Problema Cabeludo</span></button>
+      <button class="week-button" type="button" data-week="semana-4"><strong>Semana 4</strong><span>Método 635 e Kickoff</span></button>
+      <button class="week-button" type="button" data-week="semana-5"><strong>Semana 5</strong><span>Don't Build This</span></button>
+      <button class="week-button" type="button" data-week="semana-6"><strong>Semana 6</strong><span>Benchmark e refinamento</span></button>
+      <button class="week-button" type="button" data-week="semana-7"><strong>Semana 7</strong><span>Apresentação do SR1</span></button>
     </section>
 
     <section class="week-panel" id="semana-1">
@@ -272,11 +246,19 @@
         </div>
         <div class="week-2-images">
           <figure>
-            <img src="https://sites.google.com/sites-images-rt/AGr0e8_ABSGzeMfpZwSRXilv8lofenozAi5X1kSQkQAxfRNbp_pxpgZ2gdd-D5MHdN0SM-ELfnqD_veiezXJXegu75VIVnYYxye9PCbjcIGTtLlcTVZErJL1JaqB87LJH88fyq1ejM3_GFaWxorDqzpEC4EZhRcLxmFg1nXL3lSOwm_8xJOk1GXy3iWV6sjch_QHyA=s2048" alt="Painel de Desk Research com notícias, produção acadêmica, dados, vídeos e podcasts">
+            <img class="project-image" referrerpolicy="no-referrer" loading="eager" decoding="async"
+              src="https://sites.google.com/sites-images-rt/AGr0e8_ABSGzeMfpZwSRXilv8lofenozAi5X1kSQkQAxfRNbp_pxpgZ2gdd-D5MHdN0SM-ELfnqD_veiezXJXegu75VIVnYYxye9PCbjcIGTtLlcTVZErJL1JaqB87LJH88fyq1ejM3_GFaWxorDqzpEC4EZhRcLxmFg1nXL3lSOwm_8xJOk1GXy3iWV6sjch_QHyA=s2048"
+              alt="Painel de Desk Research"
+              onerror="this.nextElementSibling.style.display='grid'; this.style.display='none';">
+            <a class="image-fallback" href="https://sites.google.com/sites-images-rt/AGr0e8_ABSGzeMfpZwSRXilv8lofenozAi5X1kSQkQAxfRNbp_pxpgZ2gdd-D5MHdN0SM-ELfnqD_veiezXJXegu75VIVnYYxye9PCbjcIGTtLlcTVZErJL1JaqB87LJH88fyq1ejM3_GFaWxorDqzpEC4EZhRcLxmFg1nXL3lSOwm_8xJOk1GXy3iWV6sjch_QHyA=s2048" target="_blank" rel="noopener noreferrer" style="display:none">Abrir imagem do Desk Research</a>
             <figcaption>Desk Research</figcaption>
           </figure>
           <figure>
-            <img src="https://sites.google.com/sites-images-rt/AGr0e88Mg2B4aWF5NdTSKvqs5x414Z77EvKrwF2LbiykagcejWXHOy8Wfwv6fQPV__VtAbeebcet_bbmgViibdIyvOl71tglWZzOUPva5i1B2yVZaC3x0vXBxYldu9fvXXf_KRSYEiHyZ0FIZNzIdrRYnajP4BZyU8Ag9edcbd3vjeI5gNfHSSP1vtdKtlSBjH5gzA=s2048" alt="Máquina do Tempo com ponto de partida, passado, presente e futuro">
+            <img class="project-image" referrerpolicy="no-referrer" loading="eager" decoding="async"
+              src="https://sites.google.com/sites-images-rt/AGr0e88Mg2B4aWF5NdTSKvqs5x414Z77EvKrwF2LbiykagcejWXHOy8Wfwv6fQPV__VtAbeebcet_bbmgViibdIyvOl71tglWZzOUPva5i1B2yVZaC3x0vXBxYldu9fvXXf_KRSYEiHyZ0FIZNzIdrRYnajP4BZyU8Ag9edcbd3vjeI5gNfHSSP1vtdKtlSBjH5gzA=s2048"
+              alt="Máquina do Tempo"
+              onerror="this.nextElementSibling.style.display='grid'; this.style.display='none';">
+            <a class="image-fallback" href="https://sites.google.com/sites-images-rt/AGr0e88Mg2B4aWF5NdTSKvqs5x414Z77EvKrwF2LbiykagcejWXHOy8Wfwv6fQPV__VtAbeebcet_bbmgViibdIyvOl71tglWZzOUPva5i1B2yVZaC3x0vXBxYldu9fvXXf_KRSYEiHyZ0FIZNzIdrRYnajP4BZyU8Ag9edcbd3vjeI5gNfHSSP1vtdKtlSBjH5gzA=s2048" target="_blank" rel="noopener noreferrer" style="display:none">Abrir imagem da Máquina do Tempo</a>
             <figcaption>Máquina do Tempo</figcaption>
           </figure>
         </div>
@@ -291,7 +273,11 @@
           <p>O quadro relacionou o problema principal, as dificuldades, os desafios para solução, o público-alvo e possíveis oportunidades de melhoria.</p>
           <p>O objetivo foi transformar uma questão ampla em uma definição mais clara para orientar as próximas etapas do projeto.</p>
         </div>
-        <img src="https://sites.google.com/sites-images-rt/AGr0e88pTF_Mj6JmbEO3CU0kmq7qAMdPRxn6dOozrg7LRAijfnOm-El2DNZqfZroGJPEOrMaS_n6mmDVP37zKfohXUGnCRkBTz6cT_wTK3Kux-w6ltjps2aay68cvHXU6PnDRtOWGfxzoWGgxRkLdCA4bnx4Q2PFf9N9i1UIxv2yTyC6hNFwCNXOhL3Q-4YcIPbI5w=s2048" alt="Quadro do Problema Cabeludo do projeto">
+        <img class="project-image" referrerpolicy="no-referrer" loading="eager" decoding="async"
+          src="https://sites.google.com/sites-images-rt/AGr0e88pTF_Mj6JmbEO3CU0kmq7qAMdPRxn6dOozrg7LRAijfnOm-El2DNZqfZroGJPEOrMaS_n6mmDVP37zKfohXUGnCRkBTz6cT_wTK3Kux-w6ltjps2aay68cvHXU6PnDRtOWGfxzoWGgxRkLdCA4bnx4Q2PFf9N9i1UIxv2yTyC6hNFwCNXOhL3Q-4YcIPbI5w=s2048"
+          alt="Quadro do Problema Cabeludo"
+          onerror="this.nextElementSibling.style.display='grid'; this.style.display='none';">
+        <a class="image-fallback" href="https://sites.google.com/sites-images-rt/AGr0e88pTF_Mj6JmbEO3CU0kmq7qAMdPRxn6dOozrg7LRAijfnOm-El2DNZqfZroGJPEOrMaS_n6mmDVP37zKfohXUGnCRkBTz6cT_wTK3Kux-w6ltjps2aay68cvHXU6PnDRtOWGfxzoWGgxRkLdCA4bnx4Q2PFf9N9i1UIxv2yTyC6hNFwCNXOhL3Q-4YcIPbI5w=s2048" target="_blank" rel="noopener noreferrer" style="display:none">Abrir imagem do Problema Cabeludo</a>
       </div>
     </section>
 
@@ -302,19 +288,11 @@
           <p>Utilizamos o Método 635 com dez participantes para gerar e combinar possíveis soluções.</p>
           <p>Depois, criamos uma Matriz de Priorização dividindo as ideias entre Quick Wins, Grandes Projetos, Fill-ins e itens que poderiam ser descartados.</p>
           <p>A matriz considerou impacto, esforço e viabilidade.</p>
-          <div class="links">
-            <a class="link-button" href="https://www.canva.com/design/DAHT-9Gx8zc/6JSYiNPc3olZfX94K85NXA/edit" target="_blank" rel="noopener noreferrer">Abrir Kickoff</a>
-          </div>
+          <div class="links"><a class="link-button" href="https://www.canva.com/design/DAHT-9Gx8zc/6JSYiNPc3olZfX94K85NXA/edit" target="_blank" rel="noopener noreferrer">Abrir Kickoff</a></div>
         </div>
         <div class="week-4-images">
-          <figure>
-            <div class="image-placeholder">Espaço reservado para imagem do Método 635</div>
-            <figcaption>Método 635</figcaption>
-          </figure>
-          <figure>
-            <div class="image-placeholder">Espaço reservado para imagem da Matriz de Priorização</div>
-            <figcaption>Matriz de Priorização</figcaption>
-          </figure>
+          <figure><div class="image-placeholder">Espaço reservado para imagem do Método 635</div><figcaption>Método 635</figcaption></figure>
+          <figure><div class="image-placeholder">Espaço reservado para imagem da Matriz de Priorização</div><figcaption>Matriz de Priorização</figcaption></figure>
         </div>
       </div>
     </section>
@@ -326,19 +304,11 @@
           <p>Nesta semana, utilizamos o “Don’t Build This” para validar a ideia e identificar inconsistências e lacunas.</p>
           <p>Na avaliação inicial, o projeto recebeu nota 34/100. Depois dos comentários críticos, refinamos o texto, o escopo e a proposta. Na última avaliação, a ideia alcançou 91/100.</p>
           <p>O processo seguiu três etapas: problema → hipótese → protótipo → experimento → métricas → resultado.</p>
-          <div class="links">
-            <a class="link-button" href="https://docs.google.com/document/d/14sxEiVfWzB5OLyz5Z9_fTR1AWJoo9Y7C_neTM3v-0UI/edit?tab=t.0" target="_blank" rel="noopener noreferrer">Abrir prompt da avaliação</a>
-          </div>
+          <div class="links"><a class="link-button" href="https://docs.google.com/document/d/14sxEiVfWzB5OLyz5Z9_fTR1AWJoo9Y7C_neTM3v-0UI/edit?tab=t.0" target="_blank" rel="noopener noreferrer">Abrir prompt da avaliação</a></div>
         </div>
         <div class="week-5-images">
-          <figure>
-            <div class="image-placeholder">Espaço reservado para a avaliação inicial</div>
-            <figcaption>Avaliação inicial</figcaption>
-          </figure>
-          <figure>
-            <div class="image-placeholder">Espaço reservado para a última avaliação</div>
-            <figcaption>Última avaliação</figcaption>
-          </figure>
+          <figure><div class="image-placeholder">Espaço reservado para a avaliação inicial</div><figcaption>Avaliação inicial</figcaption></figure>
+          <figure><div class="image-placeholder">Espaço reservado para a última avaliação</div><figcaption>Última avaliação</figcaption></figure>
         </div>
       </div>
     </section>
@@ -356,14 +326,8 @@
           </div>
         </div>
         <div class="week-6-images">
-          <figure>
-            <div class="image-placeholder">Espaço reservado para imagem do Benchmark</div>
-            <figcaption>Benchmark</figcaption>
-          </figure>
-          <figure>
-            <div class="image-placeholder">Espaço reservado para imagem do Refinamento</div>
-            <figcaption>Refinamento</figcaption>
-          </figure>
+          <figure><div class="image-placeholder">Espaço reservado para imagem do Benchmark</div><figcaption>Benchmark</figcaption></figure>
+          <figure><div class="image-placeholder">Espaço reservado para imagem do Refinamento</div><figcaption>Refinamento</figcaption></figure>
         </div>
       </div>
     </section>
@@ -373,9 +337,7 @@
       <div class="week-content">
         <div class="content-box">
           <p>Nesta semana, organizamos uma apresentação com todo o trabalho desenvolvido até o momento no SR1.</p>
-          <div class="links">
-            <a class="link-button" href="https://www.canva.com/design/DAHVl4Yuf6o/neeAyh0PnCjAoVefnriAsQ/edit" target="_blank" rel="noopener noreferrer">Abrir slide do SR1</a>
-          </div>
+          <div class="links"><a class="link-button" href="https://www.canva.com/design/DAHVl4Yuf6o/neeAyh0PnCjAoVefnriAsQ/edit" target="_blank" rel="noopener noreferrer">Abrir slide do SR1</a></div>
         </div>
         <div class="image-placeholder">Espaço reservado para a capa da apresentação</div>
       </div>
@@ -389,10 +351,8 @@
     weekButtons.forEach((button) => {
       button.addEventListener("click", () => {
         const targetId = button.dataset.week;
-
         weekButtons.forEach((item) => item.classList.remove("active"));
         weekPanels.forEach((panel) => panel.classList.remove("active"));
-
         button.classList.add("active");
         document.getElementById(targetId).classList.add("active");
       });
