@@ -119,27 +119,30 @@
       text-align: center;
     }
 
-    .week-2-images, .week-4-images, .week-5-images {
+    .week-2-images, .week-4-images, .week-5-images, .week-6-images {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 16px;
     }
 
-    .week-2-images figure, .week-4-images figure, .week-5-images figure {
+    .week-2-images figure, .week-4-images figure,
+    .week-5-images figure, .week-6-images figure {
       min-width: 0;
       margin: 0;
     }
 
     .week-2-images .image-placeholder,
     .week-4-images .image-placeholder,
-    .week-5-images .image-placeholder {
+    .week-5-images .image-placeholder,
+    .week-6-images .image-placeholder {
       min-height: 260px;
       padding: 16px;
     }
 
     .week-2-images figcaption,
     .week-4-images figcaption,
-    .week-5-images figcaption {
+    .week-5-images figcaption,
+    .week-6-images figcaption {
       margin-top: 10px;
       color: var(--muted);
       font-size: 15px;
@@ -177,7 +180,8 @@
 
     @media (max-width: 760px) {
       main { padding: 40px 0; }
-      .week-grid, .week-content, .week-2-images, .week-4-images, .week-5-images {
+      .week-grid, .week-content, .week-2-images,
+      .week-4-images, .week-5-images, .week-6-images {
         grid-template-columns: 1fr;
       }
     }
@@ -194,32 +198,25 @@
 
     <section class="week-grid" aria-label="Semanas do SR1">
       <button class="week-button" type="button" data-week="semana-1">
-        <strong>Semana 1</strong>
-        <span>Organização da equipe</span>
+        <strong>Semana 1</strong><span>Organização da equipe</span>
       </button>
       <button class="week-button" type="button" data-week="semana-2">
-        <strong>Semana 2</strong>
-        <span>Desk Research e Máquina do Tempo</span>
+        <strong>Semana 2</strong><span>Desk Research e Máquina do Tempo</span>
       </button>
       <button class="week-button" type="button" data-week="semana-3">
-        <strong>Semana 3</strong>
-        <span>Problema Cabeludo</span>
+        <strong>Semana 3</strong><span>Problema Cabeludo</span>
       </button>
       <button class="week-button" type="button" data-week="semana-4">
-        <strong>Semana 4</strong>
-        <span>Método 635 e Kickoff</span>
+        <strong>Semana 4</strong><span>Método 635 e Kickoff</span>
       </button>
       <button class="week-button" type="button" data-week="semana-5">
-        <strong>Semana 5</strong>
-        <span>Don't Build This</span>
+        <strong>Semana 5</strong><span>Don't Build This</span>
       </button>
       <button class="week-button" type="button" data-week="semana-6">
-        <strong>Semana 6</strong>
-        <span>Benchmark e refinamento</span>
+        <strong>Semana 6</strong><span>Benchmark e refinamento</span>
       </button>
       <button class="week-button" type="button" data-week="semana-7">
-        <strong>Semana 7</strong>
-        <span>Apresentação do SR1</span>
+        <strong>Semana 7</strong><span>Apresentação do SR1</span>
       </button>
     </section>
 
@@ -327,7 +324,16 @@
             <a class="link-button" href="https://www.figma.com/board/AZ6qdLvT72FHdxVquxqeXX/Refinamento?node-id=0-1&amp;p=f" target="_blank" rel="noopener noreferrer">Abrir Benchmark</a>
           </div>
         </div>
-        <div class="image-placeholder">Espaço reservado para o Benchmark e o refinamento</div>
+        <div class="week-6-images">
+          <figure>
+            <div class="image-placeholder">Espaço reservado para imagem do Benchmark</div>
+            <figcaption>Benchmark</figcaption>
+          </figure>
+          <figure>
+            <div class="image-placeholder">Espaço reservado para imagem do Refinamento</div>
+            <figcaption>Refinamento</figcaption>
+          </figure>
+        </div>
       </div>
     </section>
 
