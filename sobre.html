@@ -6,49 +6,26 @@
   <title>Posso Andar? — Sobre</title>
   <style>
     :root {
-      --navy: #242933;
-      --navy-dark: #1d232d;
-      --panel: #303742;
-      --panel-hover: #39424f;
-      --line: #454d58;
       --green: #086c43;
-      --green-light: #0ca46d;
-      --white: #ffffff;
-      --muted: #d9dfe7;
+      --green-vivid: #0b8f55;
+      --green-light: #e6f4eb;
+      --ink: #263238;
+      --muted: #59666b;
+      --panel: #ffffff;
+      --line: #cfe0d3;
     }
 
     * { box-sizing: border-box; }
 
     body {
       margin: 0;
-      background: var(--navy);
-      color: var(--white);
+      background: var(--green-vivid);
+      color: var(--ink);
       font-family: Arial, Helvetica, sans-serif;
       line-height: 1.6;
     }
 
-    main {
-      width: 100%;
-      margin: 0 auto;
-    }
-
-    .hero {
-      min-height: 300px;
-      display: grid;
-      place-items: center;
-      padding: 64px 24px;
-      background: var(--green);
-      text-align: center;
-    }
-
-    .hero h1 {
-      max-width: 900px;
-      margin: 0;
-      font-size: clamp(48px, 8vw, 82px);
-      line-height: 0.88;
-      letter-spacing: 0.02em;
-      text-transform: uppercase;
-    }
+    main { width: 100%; }
 
     .members {
       width: min(1180px, calc(100% - 32px));
@@ -76,11 +53,10 @@
       aspect-ratio: 4 / 3;
       display: grid;
       place-items: center;
+      padding: 12px;
       border-bottom: 1px solid var(--line);
-      background:
-        linear-gradient(135deg, rgba(255,255,255,.08), transparent 45%),
-        #59616c;
-      color: var(--muted);
+      background: var(--green-light);
+      color: var(--green);
       font-size: 14px;
     }
 
@@ -96,6 +72,7 @@
     .member-info h2 {
       min-height: 48px;
       margin: 0 0 10px;
+      color: var(--ink);
       font-size: 17px;
       line-height: 1.35;
     }
@@ -108,37 +85,27 @@
       overflow-wrap: anywhere;
     }
 
-    .member-info .email {
-      color: var(--green-light);
-    }
-
-    .member-info .slack {
-      color: #8dbdf2;
-    }
+    .member-info .email { color: var(--green); }
+    .member-info .slack { color: #24638a; }
 
     @media (max-width: 980px) {
       .member-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
 
     @media (max-width: 560px) {
-      .hero { min-height: 220px; }
-      .hero h1 { font-size: 48px; }
+      .members { padding-top: 24px; }
       .member-grid { grid-template-columns: 1fr; }
     }
   </style>
 </head>
 <body>
   <main>
-    <section class="hero">
-      <h1>Membros<br>do<br>grupo</h1>
-    </section>
-
     <section class="members" aria-label="Membros do grupo">
       <div class="member-grid">
         <article class="member-card">
           <div class="member-photo">Espaço reservado para foto</div>
           <div class="member-info">
-            <h2>André Allysson Lira Ramos</h2>
+            <h2>André Allysson Lira Barros</h2>
             <p class="email">aalb@cesar.school</p>
             <p class="slack">@André Allysson</p>
             <p>Ciência da computação - B</p>
@@ -158,7 +125,7 @@
         <article class="member-card">
           <div class="member-photo">Espaço reservado para foto</div>
           <div class="member-info">
-            <h2>Guilherme Motta de Almeida Couveia</h2>
+            <h2>Guilherme Motta de Almeida Gouveia</h2>
             <p class="email">gmag@cesar.school</p>
             <p class="slack">@Guilherme Motta</p>
             <p>Ciência da computação - B</p>
@@ -199,7 +166,7 @@
           <div class="member-photo">Espaço reservado para foto</div>
           <div class="member-info">
             <h2>Maria Clara Freitas de Barros Correia</h2>
-            <p class="email">mcfb@cesar.school</p>
+            <p class="email">mcfbc@cesar.school</p>
             <p class="slack">@Maria Clara Freitas</p>
             <p>Ciência da computação - B</p>
           </div>
@@ -208,7 +175,7 @@
         <article class="member-card">
           <div class="member-photo">Espaço reservado para foto</div>
           <div class="member-info">
-            <h2>Mateus Luiz da Luz Breitas</h2>
+            <h2>Mateus Luiz da Luz Freitas</h2>
             <p class="email">mllf3@cesar.school</p>
             <p class="slack">@Mateus Luiz</p>
             <p>Ciência da computação - B</p>
