@@ -7,12 +7,12 @@
   <style>
     :root {
       --green: #086c43;
+      --green-dark: #064d33;
       --green-vivid: #0b8f55;
       --green-light: #e6f4eb;
       --ink: #263238;
       --muted: #59666b;
       --panel: #ffffff;
-      --line: #cfe0d3;
     }
 
     * { box-sizing: border-box; }
@@ -42,8 +42,8 @@
     .member-card {
       min-width: 0;
       overflow: hidden;
-      border: 1px solid var(--line);
-      border-radius: 14px;
+      border: 2px solid var(--green-dark);
+      border-radius: 16px;
       background: var(--panel);
       text-align: center;
     }
@@ -54,7 +54,7 @@
       display: grid;
       place-items: center;
       padding: 12px;
-      border-bottom: 1px solid var(--line);
+      border-bottom: 1px solid var(--green-dark);
       background: var(--green-light);
       color: var(--green);
       font-size: 14px;
