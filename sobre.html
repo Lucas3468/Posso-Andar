@@ -50,14 +50,17 @@
 
     .member-photo {
       width: 100%;
-      aspect-ratio: 4 / 3;
-      display: grid;
-      place-items: center;
-      padding: 12px;
+      aspect-ratio: 1 / 1;
+      overflow: hidden;
       border-bottom: 1px solid var(--green-dark);
       background: var(--green-light);
-      color: var(--green);
-      font-size: 14px;
+    }
+
+    .member-photo img {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      display: block;
     }
 
     .member-info {
@@ -103,7 +106,7 @@
     <section class="members" aria-label="Membros do grupo">
       <div class="member-grid">
         <article class="member-card">
-          <div class="member-photo">Espaço reservado para foto</div>
+          <div class="member-photo"><img src="imagens/andre.jpg" alt="Foto de André Allysson Lira Barros" style="object-position: center 20%"></div>
           <div class="member-info">
             <h2>André Allysson Lira Barros</h2>
             <p class="email">aalb@cesar.school</p>
@@ -113,7 +116,7 @@
         </article>
 
         <article class="member-card">
-          <div class="member-photo">Espaço reservado para foto</div>
+          <div class="member-photo"><img src="imagens/felipe.jpg" alt="Foto de Felipe Nunes Leal" style="object-position: center 20%"></div>
           <div class="member-info">
             <h2>Felipe Nunes Leal</h2>
             <p class="email">fnl@cesar.school</p>
@@ -123,7 +126,7 @@
         </article>
 
         <article class="member-card">
-          <div class="member-photo">Espaço reservado para foto</div>
+          <div class="member-photo"><img src="imagens/guilherme.jpg" alt="Foto de Guilherme Motta de Almeida Gouveia" style="object-position: center 20%"></div>
           <div class="member-info">
             <h2>Guilherme Motta de Almeida Gouveia</h2>
             <p class="email">gmag@cesar.school</p>
@@ -133,7 +136,7 @@
         </article>
 
         <article class="member-card">
-          <div class="member-photo">Espaço reservado para foto</div>
+          <div class="member-photo"><img src="imagens/joao.jpg" alt="Foto de João Vinicius Mendonça De Siqueira" style="object-position: center 20%"></div>
           <div class="member-info">
             <h2>João Vinicius Mendonça De Siqueira</h2>
             <p class="email">jvms3@cesar.school</p>
@@ -143,7 +146,7 @@
         </article>
 
         <article class="member-card">
-          <div class="member-photo">Espaço reservado para foto</div>
+          <div class="member-photo"><img src="imagens/lucas.jpg" alt="Foto de Lucas Rodrigues Regis" style="object-position: center 20%"></div>
           <div class="member-info">
             <h2>Lucas Rodrigues Regis</h2>
             <p class="email">lrr@cesar.school</p>
@@ -153,7 +156,7 @@
         </article>
 
         <article class="member-card">
-          <div class="member-photo">Espaço reservado para foto</div>
+          <div class="member-photo"><img src="imagens/maria-augusta.jpg" alt="Foto de Maria Augusta Alcântara Cardoso dos Santos" style="object-position: center 20%"></div>
           <div class="member-info">
             <h2>Maria Augusta Alcântara Cardoso dos Santos</h2>
             <p class="email">maacs@cesar.school</p>
@@ -163,7 +166,7 @@
         </article>
 
         <article class="member-card">
-          <div class="member-photo">Espaço reservado para foto</div>
+          <div class="member-photo"><img src="imagens/maria-clara.jpg" alt="Foto de Maria Clara Freitas de Barros Correia" style="object-position: center 20%"></div>
           <div class="member-info">
             <h2>Maria Clara Freitas de Barros Correia</h2>
             <p class="email">mcfbc@cesar.school</p>
@@ -173,7 +176,7 @@
         </article>
 
         <article class="member-card">
-          <div class="member-photo">Espaço reservado para foto</div>
+          <div class="member-photo"><img src="imagens/mateus.jpg" alt="Foto de Mateus Luiz da Luz Freitas" style="object-position: center 20%"></div>
           <div class="member-info">
             <h2>Mateus Luiz da Luz Freitas</h2>
             <p class="email">mllf3@cesar.school</p>
@@ -183,7 +186,7 @@
         </article>
 
         <article class="member-card">
-          <div class="member-photo">Espaço reservado para foto</div>
+          <div class="member-photo"><img src="imagens/roberta.jpg" alt="Foto de Roberta Cristiny de Sousa Silva" style="object-position: center 20%"></div>
           <div class="member-info">
             <h2>Roberta Cristiny de Sousa Silva</h2>
             <p class="email">rcss@cesar.school</p>
@@ -193,7 +196,7 @@
         </article>
 
         <article class="member-card">
-          <div class="member-photo">Espaço reservado para foto</div>
+          <div class="member-photo"><img src="imagens/steven.jpg" alt="Foto de Steven Kang Lin" style="object-position: center 20%"></div>
           <div class="member-info">
             <h2>Steven Kang Lin</h2>
             <p class="email">skl@cesar.school</p>
