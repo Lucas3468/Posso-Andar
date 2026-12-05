@@ -27,7 +27,8 @@
     body {
       min-height: 100vh;
       margin: 0;
-      border: 6px solid var(--green-dark);
+      border: 10px solid var(--green-dark);
+      border-radius: 32px;
       background: var(--paper);
       color: var(--ink);
       font-family: Arial, Helvetica, sans-serif;
@@ -83,6 +84,19 @@
       max-width: 620px;
       color: var(--muted);
       font-size: 19px;
+    }
+
+    .intro-aside {
+      display: grid;
+      gap: 20px;
+      align-content: center;
+    }
+
+    .project-logo {
+      display: block;
+      width: min(100%, 280px);
+      height: auto;
+      margin-inline: auto;
     }
 
     .signal-card {
@@ -157,7 +171,8 @@
 
     @media (max-width: 760px) {
       body {
-        border-width: 4px;
+        border-width: 7px;
+        border-radius: 22px;
       }
 
       main {
@@ -171,6 +186,10 @@
 
       h1 {
         font-size: 42px;
+      }
+
+      .project-logo {
+        width: min(100%, 240px);
       }
     }
   </style>
@@ -192,21 +211,29 @@
         </p>
       </div>
 
-      <aside class="signal-card">
-        <div class="signal" aria-hidden="true">
-          <span class="signal-light red"></span>
-          <span class="signal-light yellow"></span>
-          <span class="signal-light green"></span>
-        </div>
+      <div class="intro-aside">
+        <img
+          class="project-logo"
+          src="imagens/logo_completa_transparente.png"
+          alt="Logo do projeto Posso Andar?"
+        >
 
-        <h2>Um sinal mais audível</h2>
-        <p>
-          É a partir dessa lacuna que nasce o Posso Andar?, um semáforo inteligente
-          que mede o ruído da via e ajusta o volume do sinal: mais forte onde o
-          trânsito é intenso, mais suave onde a rua é calma, para que o aviso seja
-          ouvido sem incomodar.
-        </p>
-      </aside>
+        <aside class="signal-card">
+          <div class="signal" aria-hidden="true">
+            <span class="signal-light red"></span>
+            <span class="signal-light yellow"></span>
+            <span class="signal-light green"></span>
+          </div>
+
+          <h2>Um sinal mais audível</h2>
+          <p>
+            É a partir dessa lacuna que nasce o Posso Andar?, um semáforo inteligente
+            que mede o ruído da via e ajusta o volume do sinal: mais forte onde o
+            trânsito é intenso, mais suave onde a rua é calma, para que o aviso seja
+            ouvido sem incomodar.
+          </p>
+        </aside>
+      </div>
     </section>
 
     <section class="section">
